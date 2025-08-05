@@ -1,0 +1,72 @@
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.App {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f4f6f8;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: #1976d2;
+  color: #fff;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background-color: #f1f1f1;
+  transition: background-color 0.3s ease;
+}
+
+button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  height: 30px;
+  width: 60px;
+  padding: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+tbody tr td button:nth-child(even) {
+  background-color: rgb(205, 28, 28);
+}
+tfoot td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tfoot td input{
+  padding: 10px;
+}
+tfoot td button{
+  width: 70px;
+  background-color: green;
+}
